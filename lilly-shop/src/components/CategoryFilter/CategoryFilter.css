@@ -1,0 +1,23 @@
+.category-filter { width: 100%; }
+
+.filter-label {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+}
+
+.category-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* Chips already defined globally in index.css — just override sizing here */
+.category-filter .chip {
+  text-transform: capitalize;
+  font-size: 12px;
+  padding: 5px 12px;
+}
